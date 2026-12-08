@@ -94,8 +94,10 @@ end)
 -----------------------------------------
 Comm:RegisterComm("CELL_MARKS", function(prefix, message, channel, sender)
     if sender == UnitName("player") then return end
+    if not Cell.vars.hasPartyMarkPermission or not CellDB["tools"]["marks"][1]
+        or not (strfind(CellDB["tools"]["marks"][3], "^target") or strfind(CellDB["tools"]["marks"][3], "^both")) then return end
     local data = Deserialize(message)
-    if Cell.vars.hasPartyMarkPermission and CellDB["tools"]["marks"][1] and (strfind(CellDB["tools"]["marks"][3], "^target") or strfind(CellDB["tools"]["marks"][3], "^both")) and data then
+    if data then
         sender = F.GetClassColorStr(select(2, UnitClass(sender)))..sender.."|r"
 
         if data[1] then -- lock

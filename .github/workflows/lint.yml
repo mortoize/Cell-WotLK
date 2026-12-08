@@ -66,3 +66,6 @@ jobs:
 
     - name: Luacheck
       run: .luarocks/bin/luacheck .
+
+    - name: Cell marks regressions (Lua 5.1)
+      run: .lua/bin/lua .github/scripts/tests/test-marks-guard.lua
