@@ -70,6 +70,8 @@ end)
 
 local pullTicker, isPullTickerRunning
 local function Start(sec, sendToChat)
+    -- DBM may send fractional remaining seconds; the display and finite ticker share one integer.
+    sec = math.ceil(sec)
     isPullTickerRunning = true
     pullBtn:SetMaxValue(sec)
     pullBtn:Start()

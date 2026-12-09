@@ -1,3 +1,13 @@
+# Cell-WotLK 2026.12.9
+
+[Download stable installer](https://github.com/mortoize/Cell-WotLK/releases/download/v2026.12.9/Cell-WotLK-Mortoize-2026.12.9.zip) · [Maintenance release notes](MORTOIZE_RELEASE.md)
+
+Keep marks permission/codec guards and use one rounded integer for fractional DBM pull display and finite ticker scheduling.
+
+Upstream documentation and original author/license notices follow.
+
+---
+
 <div align="center">
 
 # Cell WotLK (3.3.5a)

@@ -69,3 +69,6 @@ jobs:
 
     - name: Cell marks regressions (Lua 5.1)
       run: .lua/bin/lua .github/scripts/tests/test-marks-guard.lua
+
+    - name: Cell pull ticker regressions (Lua 5.1)
+      run: .lua/bin/lua .github/scripts/tests/test-pull-ticker.lua

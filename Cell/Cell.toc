@@ -50,3 +50,5 @@ RaidFrames\Groups\NPCFrame.lua
 RaidFrames\Groups\SpotlightFrame.lua
 
 Supporters.lua
+
+## X-Mortoize-Release: 2026.12.9

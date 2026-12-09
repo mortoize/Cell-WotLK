@@ -21,3 +21,5 @@
 /Cell/.snippets export-ignore
 /Cell/Media/Roles/default.zip export-ignore
 /Cell/Tools export-ignore
+# Preserve audited installer/source bytes on every platform.
+* -text
